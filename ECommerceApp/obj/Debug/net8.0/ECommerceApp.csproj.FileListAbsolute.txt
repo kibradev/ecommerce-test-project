@@ -1,0 +1,14 @@
+C:\Users\kibra\Desktop\odevv\ECommerceApp\bin\Debug\net8.0\ECommerceApp.exe
+C:\Users\kibra\Desktop\odevv\ECommerceApp\bin\Debug\net8.0\ECommerceApp.deps.json
+C:\Users\kibra\Desktop\odevv\ECommerceApp\bin\Debug\net8.0\ECommerceApp.runtimeconfig.json
+C:\Users\kibra\Desktop\odevv\ECommerceApp\bin\Debug\net8.0\ECommerceApp.dll
+C:\Users\kibra\Desktop\odevv\ECommerceApp\bin\Debug\net8.0\ECommerceApp.pdb
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.AssemblyInfoInputs.cache
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.AssemblyInfo.cs
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.csproj.CoreCompileInputs.cache
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.dll
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\refint\ECommerceApp.dll
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.pdb
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ECommerceApp.genruntimeconfig.cache
+C:\Users\kibra\Desktop\odevv\ECommerceApp\obj\Debug\net8.0\ref\ECommerceApp.dll
